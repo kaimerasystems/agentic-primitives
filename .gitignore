@@ -1,0 +1,20 @@
+# Large binaries that don't belong in the repo
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.vtt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Local secrets — never commit
+*.env
+*.env.*
+secrets/
+*.pem
+*.key
+id_rsa*

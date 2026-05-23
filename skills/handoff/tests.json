@@ -1,0 +1,41 @@
+[
+  {
+    "input": "I'm in the middle of shipping a self-improving-loops framework and I just noticed the regenerator script needs a refactor to extract a marker-block helper. That's clearly out of scope from this work — write me a handoff doc for it. Target claude-code, autonomous (no return-to-parent needed).",
+    "expected": {
+      "contains": [
+        "status: pending",
+        "target: claude-code",
+        "return-to-parent: false",
+        "## Goal",
+        "## Out of scope",
+        "## Suggested skills",
+        "## Suggested subagent"
+      ]
+    }
+  },
+  {
+    "input": "I noticed during this database integration work that we need to set up nightly Postgres snapshots on the dev host. Fork that off as autonomous — no return.",
+    "expected": {
+      "contains": [
+        "status: pending",
+        "target: claude-code",
+        "return-to-parent: false",
+        "## Goal",
+        "## Out of scope",
+        "Sessions/_handoffs/"
+      ]
+    }
+  },
+  {
+    "input": "Mid-grilling on the security demo, I want to prototype the load-balancer Terraform separately and come back with what worked. Fork to a side session that returns to this parent when done.",
+    "expected": {
+      "contains": [
+        "status: pending",
+        "return-to-parent: true",
+        "## Goal",
+        "## Out of scope",
+        "## Return contract"
+      ]
+    }
+  }
+]

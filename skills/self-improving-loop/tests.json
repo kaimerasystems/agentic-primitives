@@ -1,0 +1,28 @@
+[
+  {
+    "input": "Audit my brain-repo curation process against the self-improving-loops framework. Specifically: how do briefing updates happen today, and does the loop close without a human?",
+    "expected": {
+      "contains": [
+        "Sensor",
+        "Policy",
+        "Tools",
+        "Quality gate",
+        "Learning",
+        "kill question"
+      ]
+    }
+  },
+  {
+    "input": "Design a self-improving loop for monitoring a firewall's policy drift. I want it to detect changes, surface them, and auto-PR fixes without me having to remember.",
+    "expected": {
+      "contains": [
+        "Sensor",
+        "Policy",
+        "Tools",
+        "Quality gate",
+        "Learning",
+        "smallest first iteration"
+      ]
+    }
+  }
+]
