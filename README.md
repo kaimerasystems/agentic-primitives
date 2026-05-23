@@ -6,12 +6,13 @@ Distilled from four talks and the working patterns that have shipped in producti
 
 ## Credits — the source talks
 
-This entire repo exists because of four talks. Read or re-watch them before applying anything below.
+This entire repo exists because of five talks. Read or re-watch them before applying anything below.
 
 | Talk | Speaker(s) | Date | URL |
 |---|---|---|---|
 | **"The AI Native Company: How One Founder Becomes a 1000x Engineer"** (Stanford CS153) | Garry Tan + Diana Hu (YC) | 2026-05-20 | [youtu.be/Lri2LNYtERM](https://youtu.be/Lri2LNYtERM) |
 | **"How to Build a Self-Improving Company with AI"** (YC Root Access) | Tom Blomfield (YC) | 2026-05-19 | [youtu.be/t-G67yKAHBQ](https://youtu.be/t-G67yKAHBQ) |
+| **"How to Build an Internal AI Agent That Evolves Itself"** (YC Root Access) | Ayush Garg (AnswerThis) | 2026-05-19 | [youtu.be/DGD9b8K42lk](https://youtu.be/DGD9b8K42lk) |
 | **"Your Coding Agent Should Do AI Systems Engineering"** | Ben Burtenshaw (Hugging Face) | 2026-05-21 | [youtu.be/JomVvNDjGb8](https://youtu.be/JomVvNDjGb8) |
 | **"/handoff is my new favourite skill"** | Matt Pocock | 2026-05-21 | [youtu.be/dtAJ2dOd3ko](https://youtu.be/dtAJ2dOd3ko) |
 

@@ -24,6 +24,8 @@ After that, read other files only when triggered.
 |---|---|
 | "what is a skill / resolver / skillify / check-resolvable" | `lessons/agentic-primitives.md` |
 | "designing a new agent workflow" | `lessons/self-improving-loops.md` |
+| "building an internal ops agent / agent that authors its own tools" | `lessons/self-extending-agents.md` |
+| "three types of memory (factual / behavioral / procedural)" | `lessons/self-extending-agents.md` §The three memory types |
 | "should I build a UI / dashboard / abstraction" | `lessons/design-principles.md` |
 | "how do I scope a skill (project vs personal)" | `lessons/skill-management.md` §Project-scoped skills |
 | "promoting a one-off into a permanent skill" | `lessons/skill-management.md` §Skillify lifecycle |
