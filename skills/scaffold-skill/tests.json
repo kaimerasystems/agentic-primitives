@@ -1,0 +1,42 @@
+[
+  {
+    "input": "I just spent 20 minutes manually pulling a YouTube transcript, archiving the metadata, and writing a lesson from it. Don't want to do this by hand next time. Skillify it. Call it `import-youtube-lesson`.",
+    "expected": {
+      "contains": [
+        "name: import-youtube-lesson",
+        "tests.json",
+        "CheckResolvable",
+        "Post-creation checklist",
+        "Resolver entry",
+        "E2E smoke test",
+        "Brain filing rules"
+      ]
+    }
+  },
+  {
+    "input": "Scaffold a new skill called `rotate-cloudflare-secret` that walks the DPAPI secret round-trip pattern. Personal scope. Should have a helper script for the wrangler stdin trap. Trigger phrases: 'rotate the X worker secret', 'cycle the refresh secret', 'regenerate cloudflare worker auth'.",
+    "expected": {
+      "contains": [
+        "name: rotate-cloudflare-secret",
+        "scripts/",
+        ".ps1",
+        "deterministic",
+        "tests.json",
+        "Post-creation checklist"
+      ]
+    }
+  },
+  {
+    "input": "Skillify the agent-fleet audit thing I just did — it's just calling check-resolvable.ps1 and surfacing findings with a recommended next action per finding. Pure orchestration, no script needed. Call it `audit-agent-fleet`.",
+    "expected": {
+      "contains": [
+        "name: audit-agent-fleet",
+        "tests.json",
+        "no script",
+        "CheckResolvable",
+        "Resolver entry",
+        "E2E smoke test"
+      ]
+    }
+  }
+]

@@ -57,6 +57,7 @@ After that, read other files only when triggered.
 |---|---|---|
 | `handoff` | Spawn a focused side session via handoff document | `skills/handoff/` |
 | `self-improving-loop` | Audit or design any workflow as a self-improving loop | `skills/self-improving-loop/` |
+| `scaffold-skill` | Promote a one-off into a permanent skill (Skillify 10-item lifecycle) | `skills/scaffold-skill/` |
 
 ### Scripts (run, don't read first)
 
